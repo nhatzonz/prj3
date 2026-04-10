@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "717681396736",
+    "firebase_url": "https://prjmb-1cc77-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "prjmb-1cc77",
+    "storage_bucket": "prjmb-1cc77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717681396736:android:8bc1aa9afe01b9ca5f9ce5",
+        "android_client_info": {
+          "package_name": "com.example.prj3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "717681396736-p10he132mg7lelru2rcvf3492incku9p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHiFD-Cs3VfeoBj6xw_iS6oxqmZrUcOQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "717681396736-p10he132mg7lelru2rcvf3492incku9p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
